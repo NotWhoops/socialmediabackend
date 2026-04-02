@@ -1,0 +1,6 @@
+@socialmediabackend_HostAddress = http://localhost:5055
+
+GET {{socialmediabackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
